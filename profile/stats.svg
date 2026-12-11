@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">taguchiu&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  : 8989, Total PRs: 2998, Total Issues: 1320, Contributed to (last year): 55</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  : 8991, Total PRs: 3001, Total Issues: 1320, Contributed to (last year): 55</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 93.76335901489304;
+        stroke-dashoffset: 93.76324481007143;
       }
     }
   
